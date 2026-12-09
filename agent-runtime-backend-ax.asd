@@ -1,7 +1,7 @@
 (defsystem "agent-runtime-backend-ax"
   :version "0.1.0"
   :description "AX gRPC backend for agent-runtime-protocol (thin ax.io/v1alpha1 mapping)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("agent-runtime-protocol" "grpc-protocol" "task-protocol")
   :serial t
