@@ -11,7 +11,7 @@
   :in-order-to ((test-op (test-op "agent-runtime-backend-ax/tests"))))
 
 (defsystem "agent-runtime-backend-ax/tests"
-  :depends-on ("agent-runtime-backend-ax" "rove")
+  :depends-on ("agent-runtime-backend-ax" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
